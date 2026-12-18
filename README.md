@@ -14,4 +14,4 @@ I study NLP: how machines read, understand and write language, and how to tell w
 
 **Next:** a tokenizer and a small GPT from scratch in 2027, then tests that show where real language models fail, in English and in Hinglish.
 
-Client work opens July 2027. [Website](https://ayushraj31.vercel.app) · [LinkedIn](https://www.linkedin.com/in/geekyayush/) · ayushraj310@gmail.com
+[Website](https://ayushraj31.vercel.app) · [LinkedIn](https://www.linkedin.com/in/geekyayush/) · ayushraj310@gmail.com
